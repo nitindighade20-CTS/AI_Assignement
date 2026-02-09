@@ -1,0 +1,10 @@
+Wiki on Python : https://en.wikipedia.org/wiki/Python_(programming_language)
+About IPYNB files : https://www.adobe.com/uk/acrobat/resources/document-files/text-files/ipynb.html
+Programming paradigms : https://en.wikipedia.org/wiki/Programming_paradigm
+Naming Python variables : https://www.w3schools.com/python/python_variables_names.asp
+Documentation of data types : https://docs.python.org/3/library/datatypes.html
+Two’s complement :  https://en.wikipedia.org/wiki/Two%27s_complement
+Operators and expressions in Python :  https://realpython.com/python-operators-expressions/
+Colab features you may have missed : https://www.youtube.com/watch?v=rNgswRZ2C1Y
+About debuggers : https://www.geeksforgeeks.org/operating-systems/what-is-debuggers/
+Introduction to version controlAC : https://git-scm.com/book/ms/v2/Getting-Started-About-Version-Control

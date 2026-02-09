@@ -1,0 +1,29 @@
+Instructions
+
+You are given four integers a, b, c, and d. Perform the following operations:
+
+
+
+1. Update a using the formula a = a * b + c
+
+2. Check if a is divisible by d and greater than both b and c
+
+3. Print the result of this condition (True or False)
+
+
+
+Sample Input:
+
+2
+
+3
+
+4
+
+10
+
+
+
+Sample Output:
+
+True
